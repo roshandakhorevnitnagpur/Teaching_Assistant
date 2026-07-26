@@ -162,7 +162,7 @@ NURON is a generative language model. Metrics used:
 | **Quantization** | bitsandbytes (4-bit NF4) |
 | **Training Loop** | HuggingFace TRL (SFTTrainer) |
 | **UI** | Gradio |
-| **Text-to-Speech** | Kokoro TTS |
+| **Text-to-Speech** | F5-TTS |
 | **Model Hosting** | HuggingFace Hub |
 | **Environment** | Google Colab (T4 GPU) |
 
