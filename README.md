@@ -11,7 +11,7 @@
 - 🧬 **Custom BPE Tokenizer** — Byte-level tokenizer trained from scratch on Hinglish ML corpus (8,000 vocab)
 - 🏗️ **GPT-2 Style Transformer** — Decoder-only architecture built from scratch (1.82M parameters)
 - 🔧 **QLoRA Fine-tuning** — LLaMA-3.2-1B fine-tuned with Unsloth + bitsandbytes on T4 GPU
-- 🔊 **Voice Output** — Kokoro TTS integration with animated Siri-style orb UI
+- 🔊 **Voice Output** — F5-TTS integration with animated Siri-style orb UI
 - 🌐 **Gradio Web UI** — Clean chat interface deployed via Gradio
 - 🤗 **HuggingFace Hub** — Model publicly available at `roshandakhore2003/saugata-sir-bot-1b`
 
